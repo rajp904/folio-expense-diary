@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+dist/
+.DS_Store
+
+# Environment files (never commit keys)
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
